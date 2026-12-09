@@ -9,11 +9,11 @@ Descriptive checks → rule-based label normalization → text cleaning → VADE
 ## Outputs
 
 **Sentiment structure**
-![Sentiment distribution](figures/sentiment_donut.png)
+![Sentiment distribution](sentiment_donut.png)
 
 **Positive vs negative narratives**
-![Positive](figures/wc_positive.png)
-![Negative](figures/wc_negative.png)
+![Positive](wordcloud_positive_vader.png)
+![Negative](wordcloud_negative_vader.png)
 
 Full analysis in `notebook/sentiment_analysis.ipynb` and slides in `report/`.
 
